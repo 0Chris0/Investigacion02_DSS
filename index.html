@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Biblioteca Digital</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="contenedor-principal">
+
+  <h1>📚 Biblioteca Digital</h1>
+
+  <!-- ESTADO (IMPORTANTE para app.js) -->
+  <div class="barra-estado">
+    <span class="indicador-estado" id="indicador-estado"></span>
+    <span id="texto-estado">Iniciando conexión...</span>
+    <span id="hora-actualizacion"></span>
+  </div>
+
+  <!-- TARJETA LIBROS -->
+  <div class="tarjeta">
+
+    <div class="tarjeta-cabecera">
+      <h2>Libros registrados</h2>
+      <button onclick="consultarAPI()">Actualizar</button>
+    </div>
+
+    <!-- CARGANDO -->
+    <div id="panel-cargando" class="panel-cargando">
+      <p>Cargando...</p>
+    </div>
+
+    <!-- ERROR -->
+    <div id="panel-error" class="panel-error" style="display:none">
+      <p id="mensaje-error"></p>
+    </div>
+
+    <!-- TABLA -->
+    <div id="panel-tabla" style="display:none">
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Título</th>
+            <th>Autor</th>
+          </tr>
+        </thead>
+        <tbody id="filas-tabla"></tbody>
+      </table>
+      <div id="total-registros"></div>
+    </div>
+
+  </div>
+
+  <!-- FORMULARIO (TU PARTE) -->
+  <div class="tarjeta">
+    <h2>Agregar libro</h2>
+
+    <form id="formulario-libro">
+      <input type="text" id="titulo" placeholder="Título" required>
+      <input type="text" id="autor" placeholder="Autor" required>
+      <button type="submit">Guardar</button>
+    </form>
+
+    <p id="mensaje-envio"></p>
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+<script src="envio.js"></script>
+
+</body>
+</html>

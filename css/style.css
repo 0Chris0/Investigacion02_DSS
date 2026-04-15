@@ -1,0 +1,124 @@
+/* ===== FONDO GENERAL ===== */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: url('https://images.unsplash.com/photo-1512820790803-83ca734da794') no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== CONTENEDOR PRINCIPAL ===== */
+.contenedor-principal {
+  width: 900px;
+  padding: 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(15px);
+  background: rgba(20, 20, 30, 0.6);
+  box-shadow: 0 0 40px rgba(0,0,0,0.8);
+  color: #fff;
+}
+
+/* ===== TITULO ===== */
+h1 {
+  text-align: center;
+  color: #d4af37;
+  margin-bottom: 20px;
+}
+
+/* ===== ESTADO ===== */
+.barra-estado {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+/* ===== BOTÓN ===== */
+button {
+  background: linear-gradient(135deg, #d4af37, #f9d976);
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #000;
+  transition: 0.3s;
+}
+
+button:hover {
+  box-shadow: 0 0 15px #d4af37;
+}
+
+/* ===== TARJETAS ===== */
+.tarjeta {
+  margin-top: 20px;
+}
+
+/* ===== TABLA ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+th {
+  text-align: left;
+  padding: 12px;
+  color: #d4af37;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+td {
+  padding: 10px;
+}
+
+tr:nth-child(even) {
+  background: rgba(255,255,255,0.05);
+}
+
+tr:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+/* ===== FORMULARIO ===== */
+#formulario-libro {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* INPUTS */
+#formulario-libro input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+}
+
+/* BOTÓN GUARDAR */
+#formulario-libro button {
+  background: linear-gradient(135deg, #d4af37, #f9d976);
+  color: black;
+}
+
+/* MENSAJE */
+#mensaje-envio {
+  margin-top: 10px;
+  color: #d4af37;
+}
+
+/* PANEL */
+.panel-cargando,
+.panel-error {
+  margin-top: 10px;
+}
+
+/* TABLA FOOTER */
+#total-registros {
+  margin-top: 10px;
+  font-size: 14px;
+}

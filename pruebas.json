@@ -1,0 +1,9 @@
+[
+  { "id": 1, "titulo": "Bajo la misma estrella", "autor": "John Green" },
+  { "id": 2, "titulo": "El principito", "autor": "Antoine de Saint-Exupéry" },
+  { "id": 3, "titulo": "Harry Potter", "autor": "J.K. Rowling" },
+  { "id": 4, "titulo": "Los juegos del hambre", "autor": "Suzanne Collins" },
+  { "id": 5, "titulo": "Crepúsculo", "autor": "Stephenie Meyer" },
+  { "id": 6, "titulo": "Orgullo y prejuicio", "autor": "Jane Austen" }
+
+]
